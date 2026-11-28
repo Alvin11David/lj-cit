@@ -4,3 +4,4 @@
 *.iml
 api-client/
 docs/
+.env
