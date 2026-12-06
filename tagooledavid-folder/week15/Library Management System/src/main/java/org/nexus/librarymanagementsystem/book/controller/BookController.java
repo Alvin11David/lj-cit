@@ -10,6 +10,7 @@ import org.nexus.librarymanagementsystem.book.facade.BookFacade;
 import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -21,6 +22,7 @@ public class BookController {
     this.bookFacade = bookFacade;
   }
 
+  @PreAuthorize("hasRole('LIBRARIAN')")
   @PostMapping
   public ResponseEntity<ApiResponse<BookResponse>> create(@Valid @RequestBody BookRequest request) {
     BookResponse created = bookFacade.create(request);
@@ -28,12 +30,16 @@ public class BookController {
         .body(new ApiResponse<>("SUCCESS", "Book created successfully", created));
   }
 
+
+  @PreAuthorize("hasAnyRole('MEMBER','LIBRARIAN')")
   @GetMapping("/{id}")
   public ResponseEntity<ApiResponse<BookResponse>> findById(@PathVariable Long id) {
     return ResponseEntity.ok(
         new ApiResponse<>("SUCCESS", "Book fetched successfully", bookFacade.findById(id)));
   }
 
+
+  @PreAuthorize("hasAnyRole('MEMBER','LIBRARIAN')")
   @GetMapping
   public ResponseEntity<ApiResponse<List<BookResponse>>> findPage(
       @RequestParam(defaultValue = "1") int page,
@@ -47,6 +53,7 @@ public class BookController {
         new ApiResponse<>("SUCCESS", "Books fetched successfully", result.getContent(), pageInfo));
   }
 
+  @PreAuthorize("hasRole('LIBRARIAN')")
   @PutMapping("/{id}")
   public ResponseEntity<ApiResponse<BookResponse>> update(
       @PathVariable Long id, @Valid @RequestBody BookRequest request) {
@@ -54,6 +61,8 @@ public class BookController {
         new ApiResponse<>("SUCCESS", "Book updated successfully", bookFacade.update(id, request)));
   }
 
+
+  @PreAuthorize("hasRole('LIBRARIAN')")
   @DeleteMapping("/{id}")
   public ResponseEntity<Void> deleteById(@PathVariable Long id) {
     bookFacade.deleteById(id);
