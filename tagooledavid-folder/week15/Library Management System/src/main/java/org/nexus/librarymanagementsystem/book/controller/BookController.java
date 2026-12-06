@@ -30,14 +30,12 @@ public class BookController {
         .body(new ApiResponse<>("SUCCESS", "Book created successfully", created));
   }
 
-
   @PreAuthorize("hasAnyRole('MEMBER','LIBRARIAN')")
   @GetMapping("/{id}")
   public ResponseEntity<ApiResponse<BookResponse>> findById(@PathVariable Long id) {
     return ResponseEntity.ok(
         new ApiResponse<>("SUCCESS", "Book fetched successfully", bookFacade.findById(id)));
   }
-
 
   @PreAuthorize("hasAnyRole('MEMBER','LIBRARIAN')")
   @GetMapping
@@ -60,7 +58,6 @@ public class BookController {
     return ResponseEntity.ok(
         new ApiResponse<>("SUCCESS", "Book updated successfully", bookFacade.update(id, request)));
   }
-
 
   @PreAuthorize("hasRole('LIBRARIAN')")
   @DeleteMapping("/{id}")

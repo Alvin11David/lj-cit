@@ -8,6 +8,7 @@ import org.nexus.librarymanagementsystem.loan.dto.LoanResponse;
 import org.nexus.librarymanagementsystem.loan.facade.LoanFacade;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -32,6 +33,7 @@ public class LoanController {
         new ApiResponse<>("SUCCESS", "Loan fetched successfully", loanFacade.findById(id)));
   }
 
+  @PreAuthorize("hasRole('LIBRARIAN')")
   @GetMapping
   public ResponseEntity<ApiResponse<List<LoanResponse>>> findAll() {
     return ResponseEntity.ok(
