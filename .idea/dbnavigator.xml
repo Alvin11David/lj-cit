@@ -5,7 +5,6 @@
     <preferences />
   </component>
   <component name="DBNavigator.Project.DatabaseAssistantManager">
-    <assistants />
     <selection-state>
       <model-selection />
     </selection-state>
@@ -13,14 +12,12 @@
   <component name="DBNavigator.Project.DatabaseBrowserManager">
     <autoscroll-to-editor value="false" />
     <autoscroll-from-editor value="true" />
-    <show-object-properties value="true" />
     <loaded-nodes />
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
     <open-files />
   </component>
   <component name="DBNavigator.Project.Settings">
-    <states />
     <connections />
     <browser-settings>
       <general>
@@ -62,8 +59,6 @@
           <object-type name="DBLINK" enabled="true" />
           <object-type name="CREDENTIAL" enabled="true" />
           <object-type name="AI_PROFILE" enabled="true" />
-          <object-type name="MINING_MODEL" enabled="true" />
-          <object-type name="DATASOURCE_CONFIG" enabled="true" />
         </object-type-filter>
       </filters>
       <sorting>
@@ -172,11 +167,7 @@
           <content-type name="JavaScript" enabled="true" />
           <content-type name="JSON" enabled="true" />
           <content-type name="JSON5" enabled="true" />
-          <content-type name="JSP" enabled="true" />
-          <content-type name="JSPx" enabled="true" />
           <content-type name="Groovy" enabled="true" />
-          <content-type name="FTL" enabled="true" />
-          <content-type name="VTL" enabled="true" />
           <content-type name="YAML" enabled="true" />
           <content-type name="Manifest" enabled="true" />
         </content-types>
@@ -191,14 +182,11 @@
         <show-spec-declaration-navigation-gutter value="true" />
         <enable-spellchecking value="true" />
         <enable-reference-spellchecking value="false" />
-        <show-parser-issue-notifications value="true" />
-        <show-dialect-suggestion-notifications value="true" />
       </general>
       <confirmations>
         <save-changes value="false" />
         <revert-changes value="true" />
         <exit-on-changes value="ASK" />
-        <close-temporary-console value="ASK" />
       </confirmations>
     </code-editor-settings>
     <code-completion-settings>
@@ -227,14 +215,9 @@
             <filter-element type="OBJECT" id="function" selected="true" />
             <filter-element type="OBJECT" id="package" selected="true" />
             <filter-element type="OBJECT" id="type" selected="true" />
-            <filter-element type="OBJECT" id="java class" selected="true" />
-            <filter-element type="OBJECT" id="java resource" selected="true" />
             <filter-element type="OBJECT" id="dimension" selected="true" />
             <filter-element type="OBJECT" id="cluster" selected="true" />
             <filter-element type="OBJECT" id="dblink" selected="true" />
-            <filter-element type="OBJECT" id="credential" selected="true" />
-            <filter-element type="OBJECT" id="AI profile" selected="true" />
-            <filter-element type="OBJECT" id="mining model" selected="true" />
           </user-schema>
           <public-schema>
             <filter-element type="OBJECT" id="table" selected="false" />
@@ -250,14 +233,9 @@
             <filter-element type="OBJECT" id="function" selected="false" />
             <filter-element type="OBJECT" id="package" selected="false" />
             <filter-element type="OBJECT" id="type" selected="false" />
-            <filter-element type="OBJECT" id="java class" selected="false" />
-            <filter-element type="OBJECT" id="java resource" selected="false" />
             <filter-element type="OBJECT" id="dimension" selected="false" />
             <filter-element type="OBJECT" id="cluster" selected="false" />
             <filter-element type="OBJECT" id="dblink" selected="false" />
-            <filter-element type="OBJECT" id="credential" selected="false" />
-            <filter-element type="OBJECT" id="AI profile" selected="false" />
-            <filter-element type="OBJECT" id="mining model" selected="false" />
           </public-schema>
           <any-schema>
             <filter-element type="OBJECT" id="table" selected="true" />
@@ -273,14 +251,9 @@
             <filter-element type="OBJECT" id="function" selected="true" />
             <filter-element type="OBJECT" id="package" selected="true" />
             <filter-element type="OBJECT" id="type" selected="true" />
-            <filter-element type="OBJECT" id="java class" selected="true" />
-            <filter-element type="OBJECT" id="java resource" selected="true" />
             <filter-element type="OBJECT" id="dimension" selected="true" />
             <filter-element type="OBJECT" id="cluster" selected="true" />
             <filter-element type="OBJECT" id="dblink" selected="true" />
-            <filter-element type="OBJECT" id="credential" selected="true" />
-            <filter-element type="OBJECT" id="AI profile" selected="true" />
-            <filter-element type="OBJECT" id="mining model" selected="true" />
           </any-schema>
         </basic-filter>
         <extended-filter>
@@ -307,14 +280,9 @@
             <filter-element type="OBJECT" id="function" selected="true" />
             <filter-element type="OBJECT" id="package" selected="true" />
             <filter-element type="OBJECT" id="type" selected="true" />
-            <filter-element type="OBJECT" id="java class" selected="true" />
-            <filter-element type="OBJECT" id="java resource" selected="true" />
             <filter-element type="OBJECT" id="dimension" selected="true" />
             <filter-element type="OBJECT" id="cluster" selected="true" />
             <filter-element type="OBJECT" id="dblink" selected="true" />
-            <filter-element type="OBJECT" id="credential" selected="true" />
-            <filter-element type="OBJECT" id="AI profile" selected="true" />
-            <filter-element type="OBJECT" id="mining model" selected="true" />
           </user-schema>
           <public-schema>
             <filter-element type="OBJECT" id="table" selected="true" />
@@ -333,9 +301,6 @@
             <filter-element type="OBJECT" id="dimension" selected="true" />
             <filter-element type="OBJECT" id="cluster" selected="true" />
             <filter-element type="OBJECT" id="dblink" selected="true" />
-            <filter-element type="OBJECT" id="credential" selected="true" />
-            <filter-element type="OBJECT" id="AI profile" selected="true" />
-            <filter-element type="OBJECT" id="mining model" selected="true" />
           </public-schema>
           <any-schema>
             <filter-element type="OBJECT" id="table" selected="true" />
@@ -351,14 +316,9 @@
             <filter-element type="OBJECT" id="function" selected="true" />
             <filter-element type="OBJECT" id="package" selected="true" />
             <filter-element type="OBJECT" id="type" selected="true" />
-            <filter-element type="OBJECT" id="java class" selected="true" />
-            <filter-element type="OBJECT" id="java resource" selected="true" />
             <filter-element type="OBJECT" id="dimension" selected="true" />
             <filter-element type="OBJECT" id="cluster" selected="true" />
             <filter-element type="OBJECT" id="dblink" selected="true" />
-            <filter-element type="OBJECT" id="credential" selected="true" />
-            <filter-element type="OBJECT" id="AI profile" selected="true" />
-            <filter-element type="OBJECT" id="mining model" selected="true" />
           </any-schema>
         </extended-filter>
       </filters>
@@ -440,17 +400,6 @@
     </operation-settings>
     <ddl-file-settings>
       <extensions>
-        <mapping file-type-id="VIEW" file-name-patterns="*.vw" />
-        <mapping file-type-id="TRIGGER" file-name-patterns="*.trg" />
-        <mapping file-type-id="PROCEDURE" file-name-patterns="*.prc" />
-        <mapping file-type-id="FUNCTION" file-name-patterns="*.fnc" />
-        <mapping file-type-id="PACKAGE" file-name-patterns="*.pkg" />
-        <mapping file-type-id="PACKAGE_SPEC" file-name-patterns="*.pks" />
-        <mapping file-type-id="PACKAGE_BODY" file-name-patterns="*.pkb" />
-        <mapping file-type-id="TYPE" file-name-patterns="*.tpe" />
-        <mapping file-type-id="TYPE_SPEC" file-name-patterns="*.tps" />
-        <mapping file-type-id="TYPE_BODY" file-name-patterns="*.tpb" />
-        <mapping file-type-id="JAVA_SOURCE" file-name-patterns="*.sql" />
       </extensions>
       <general>
         <lookup-ddl-files value="true" />
@@ -471,7 +420,6 @@
         <environment-types>
           <environment-type id="development" name="Development" description="Development environment" color="-2430209/-12296320" readonly-code="false" readonly-data="false" />
           <environment-type id="integration" name="Integration" description="Integration environment" color="-2621494/-12163514" readonly-code="true" readonly-data="false" />
-          <environment-type id="production" name="Production" description="Production environment" color="-11574/-10271420" readonly-code="true" readonly-data="true" />
           <environment-type id="other" name="Other" description="" color="-1576/-10724543" readonly-code="false" readonly-data="false" />
         </environment-types>
         <visibility-settings>
