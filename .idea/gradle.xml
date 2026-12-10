@@ -8,7 +8,7 @@
         <option name="gradleJvm" value="21" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/cit-java-alvin" />
+            <option value="$PROJECT_DIR$/CiT-Java-Alvin" />
           </set>
         </option>
       </GradleProjectSettings>
