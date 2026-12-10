@@ -4,6 +4,7 @@ import librarymanagementsystem.messaging.LoanEventProducer;
 import org.springframework.web.bind.annotation.*;
 
 import java.awt.print.Book;
+import java.time.LocalDate;
 
 @RestController
 @RequestMapping("/loans")
@@ -15,11 +16,17 @@ public class LoanController {
         this.producer = producer;
     }
 
-    public record LoanRequest(String memberId, String bookTitle) {}
+    public record LoanRequest(long loanId, String memberId, long bookId, LocalDate dueDate) {}
 
     @PostMapping
     public String borrowBook(@RequestBody LoanRequest request) {
-        producer.loanCreated(request.memberId, request.bookTitle);
-        return "Loan event published for " + request.bookTitle;
+        producer.loanCreated(
+                request.loanId(),
+                request.memberId(),
+                request.bookId(),
+                request.dueDate()
+
+        );
+        return "Loan event published for " + request.loanId();
     }
 }
