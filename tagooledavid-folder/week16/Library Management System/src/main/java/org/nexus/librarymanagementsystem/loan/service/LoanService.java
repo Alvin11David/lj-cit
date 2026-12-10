@@ -32,7 +32,9 @@ public class LoanService {
     return loanRepository.findAllWithBookAndMember();
   }
 
-  public List<Loan> findLoansForMember(Long id){ return loanRepository.findAllById(id);}
+  public List<Loan> findLoansForMember(Long id) {
+    return loanRepository.findAllById(id);
+  }
 
   public List<Loan> findAll() {
     return loanRepository.findAll();

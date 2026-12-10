@@ -65,6 +65,4 @@ public class LoanFacade {
     loan.setReturnedAt(LocalDate.now());
     return loanMapper.toResponse(loanService.save(loan));
   }
-
-
 }

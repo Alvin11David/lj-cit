@@ -46,11 +46,10 @@ public class LoanController {
 
   @PreAuthorize("hasRole('MEMBER')")
   @GetMapping("/my-loans")
-  public ResponseEntity<ApiResponse<List<LoanResponse>>> myLoans(@AuthenticationPrincipal Jwt jwt){
+  public ResponseEntity<ApiResponse<List<LoanResponse>>> myLoans(@AuthenticationPrincipal Jwt jwt) {
     String memberId = jwt.getSubject();
     ApiResponse<List<LoanResponse>> loans;
-    return ResponseEntity.ok(new ApiResponse<>("SUCCESS","Loans fetched",loans));
-
+    return ResponseEntity.ok(new ApiResponse<>("SUCCESS", "Loans fetched", loans));
   }
 
   @PutMapping("/{id}/return")
