@@ -27,7 +27,7 @@ public class SecurityConfig {
   private final CustomUserDetailsService customUserDetailsService;
 
   public SecurityConfig(
-      /**JwtAuthFilter jwtAuthFilter*/, CustomUserDetailsService customUserDetailsService) {
+      /**JwtAuthFilter jwtAuthFilter ,*/ CustomUserDetailsService customUserDetailsService) {
     //this.jwtAuthFilter = jwtAuthFilter;
     this.customUserDetailsService = customUserDetailsService;
   }
