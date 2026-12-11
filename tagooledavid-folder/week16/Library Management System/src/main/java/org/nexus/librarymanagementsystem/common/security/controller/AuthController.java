@@ -2,9 +2,7 @@ package org.nexus.librarymanagementsystem.common.security.controller;
 
 import jakarta.validation.Valid;
 import org.nexus.librarymanagementsystem.book.dto.ApiResponse;
-import org.nexus.librarymanagementsystem.common.security.dto.LoginRequest;
 import org.nexus.librarymanagementsystem.common.security.dto.RegisterRequest;
-import org.nexus.librarymanagementsystem.common.security.dto.TokenResponse;
 import org.nexus.librarymanagementsystem.common.security.facade.AuthFacade;
 import org.nexus.librarymanagementsystem.member.dto.MemberResponse;
 import org.springframework.http.HttpStatus;

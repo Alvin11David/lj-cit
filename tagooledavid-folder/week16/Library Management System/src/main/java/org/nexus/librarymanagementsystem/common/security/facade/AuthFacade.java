@@ -11,12 +11,9 @@ import org.springframework.stereotype.Service;
 public class AuthFacade {
   private final MemberFacade memberFacade;
 
-  public AuthFacade(
-      MemberFacade memberFacade
-      ) {
+  public AuthFacade(MemberFacade memberFacade) {
 
     this.memberFacade = memberFacade;
-
   }
 
   public MemberResponse createMember(RegisterRequest registerRequest) {
