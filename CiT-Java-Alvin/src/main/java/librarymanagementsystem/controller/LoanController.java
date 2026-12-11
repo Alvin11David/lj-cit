@@ -1,31 +1,29 @@
 package librarymanagementsystem.controller;
 
-import librarymanagementsystem.messaging.LoanEventProducer;
+import librarymanagementsystem.facade.LibraryFacade;
 import org.springframework.web.bind.annotation.*;
 
-import java.awt.print.Book;
 import java.time.LocalDate;
 
 @RestController
 @RequestMapping("/loans")
 public class LoanController {
 
-    private final LoanEventProducer producer;
+    private final LibraryFacade facade;
 
-    public LoanController(LoanEventProducer producer) {
-        this.producer = producer;
+    public LoanController(LibraryFacade facade) {
+        this.facade = facade;
     }
 
     public record LoanRequest(long loanId, String memberId, long bookId, LocalDate dueDate) {}
 
     @PostMapping
     public String borrowBook(@RequestBody LoanRequest request) {
-        producer.loanCreated(
+        facade.borrowBook(
                 request.loanId(),
                 request.memberId(),
                 request.bookId(),
                 request.dueDate()
-
         );
         return "Loan event published for " + request.loanId();
     }
