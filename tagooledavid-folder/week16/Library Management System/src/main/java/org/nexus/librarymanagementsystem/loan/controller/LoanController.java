@@ -49,6 +49,7 @@ public class LoanController {
    * ResponseEntity.ok(new ApiResponse<>("SUCCESS", "Loans fetched", loans)); }
    */
   @PutMapping("/{id}/return")
+  @PreAuthorize("hasAnyRole('MEMBER','LIBRARIAN')")
   public ResponseEntity<ApiResponse<LoanResponse>> returnLoan(@PathVariable Long id) {
     return ResponseEntity.ok(
         new ApiResponse<>("SUCCESS", "Loan returned successfully", loanFacade.returnLoan(id)));
