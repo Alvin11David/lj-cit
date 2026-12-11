@@ -43,7 +43,7 @@ public class LoanController {
     return ResponseEntity.ok(
         new ApiResponse<>("SUCCESS", "Loans fetched successfully", loanFacade.findAll()));
   }
-
+/**
   @PreAuthorize("hasRole('MEMBER')")
   @GetMapping("/my-loans")
   public ResponseEntity<ApiResponse<List<LoanResponse>>> myLoans(@AuthenticationPrincipal Jwt jwt) {
@@ -51,6 +51,7 @@ public class LoanController {
     ApiResponse<List<LoanResponse>> loans;
     return ResponseEntity.ok(new ApiResponse<>("SUCCESS", "Loans fetched", loans));
   }
+ */
 
   @PutMapping("/{id}/return")
   public ResponseEntity<ApiResponse<LoanResponse>> returnLoan(@PathVariable Long id) {
