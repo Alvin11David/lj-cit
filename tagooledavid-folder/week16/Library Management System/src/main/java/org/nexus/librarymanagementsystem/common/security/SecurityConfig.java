@@ -23,33 +23,16 @@ import org.springframework.security.web.SecurityFilterChain;
 @EnableWebSecurity
 @EnableMethodSecurity
 public class SecurityConfig {
-  // private final JwtAuthFilter jwtAuthFilter;
-  private final CustomUserDetailsService customUserDetailsService;
+
+
 
   public SecurityConfig(
-      /** JwtAuthFilter jwtAuthFilter , */
-      CustomUserDetailsService customUserDetailsService) {
-    // this.jwtAuthFilter = jwtAuthFilter;
-    this.customUserDetailsService = customUserDetailsService;
+
+      ) {
+
+
   }
 
-  @Bean
-  PasswordEncoder passwordEncoder() {
-    return new BCryptPasswordEncoder();
-  }
-
-  @Bean
-  AuthenticationProvider authenticationProvider() {
-    DaoAuthenticationProvider daoAuthenticationProvider =
-        new DaoAuthenticationProvider(customUserDetailsService);
-    daoAuthenticationProvider.setPasswordEncoder(passwordEncoder());
-    return daoAuthenticationProvider;
-  }
-
-  @Bean
-  AuthenticationManager authenticationManager(AuthenticationConfiguration config) throws Exception {
-    return config.getAuthenticationManager();
-  }
 
   @Bean
   SecurityFilterChain filterChain(HttpSecurity http) throws Exception {

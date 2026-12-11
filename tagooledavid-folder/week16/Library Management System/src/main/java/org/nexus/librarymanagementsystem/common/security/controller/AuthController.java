@@ -23,15 +23,6 @@ public class AuthController {
     this.authFacade = authFacade;
   }
 
-  @PostMapping("/login")
-  public ResponseEntity<ApiResponse<TokenResponse>> login(
-      @Valid @RequestBody LoginRequest loginRequest) {
-    TokenResponse tokenResponse = authFacade.loginMember(loginRequest);
-    ApiResponse<TokenResponse> body = new ApiResponse<>("SUCCESSFUL", "LOGIN OK", tokenResponse);
-
-    return ResponseEntity.status(HttpStatus.OK).body(body);
-  }
-
   @PostMapping("/register")
   public ResponseEntity<ApiResponse<MemberResponse>> register(
       @Valid @RequestBody RegisterRequest registerRequest) {
