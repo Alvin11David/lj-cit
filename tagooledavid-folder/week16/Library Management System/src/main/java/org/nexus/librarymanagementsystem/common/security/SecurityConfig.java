@@ -23,12 +23,13 @@ import org.springframework.security.web.SecurityFilterChain;
 @EnableWebSecurity
 @EnableMethodSecurity
 public class SecurityConfig {
-  //private final JwtAuthFilter jwtAuthFilter;
+  // private final JwtAuthFilter jwtAuthFilter;
   private final CustomUserDetailsService customUserDetailsService;
 
   public SecurityConfig(
-      /**JwtAuthFilter jwtAuthFilter ,*/ CustomUserDetailsService customUserDetailsService) {
-    //this.jwtAuthFilter = jwtAuthFilter;
+      /** JwtAuthFilter jwtAuthFilter , */
+      CustomUserDetailsService customUserDetailsService) {
+    // this.jwtAuthFilter = jwtAuthFilter;
     this.customUserDetailsService = customUserDetailsService;
   }
 

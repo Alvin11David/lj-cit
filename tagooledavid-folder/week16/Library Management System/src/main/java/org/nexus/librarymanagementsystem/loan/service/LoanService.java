@@ -31,7 +31,6 @@ public class LoanService {
   public List<Loan> findAllWithBookAndMember() {
     return loanRepository.findAllWithBookAndMember();
   }
-  
 
   public List<Loan> findAll() {
     return loanRepository.findAll();
