@@ -1,0 +1,15 @@
+A topic fees.payment-received has 4 partitions and is keyed by student id. Answer:
+6. Will two payments for the same student be processed in order? Why?
+Ans: Yes, because both of them will be carrying the same student id and the partition groups events with the same id in order of which they were sent.
+
+7. A receipts service runs 2 instances in one group. How many partitions does
+each read?
+Ans: If 4 partitions are divided among the 2 instances then each reads 2 partitions.
+
+8. An analytics service starts tomorrow with its own group. Can it read last
+week's payments?
+Ans: Yes, if the offset is configured to earliest than latest and if the retention policy is configured for kafak to retain the records.
+
+9. What happens if the receipts service runs 6 instances?
+Ans: the 4 partitions will be assigned to the instance while the 2 will sit idle.
+
