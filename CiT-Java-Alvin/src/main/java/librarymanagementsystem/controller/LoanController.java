@@ -27,4 +27,15 @@ public class LoanController {
         );
         return "Loan event published for " + request.loanId();
     }
+
+    @GetMapping
+    public java.util.Collection<librarymanagementsystem.messaging.LoanCreatedData> listLoans() {
+        return facade.findAllLoans();
+    }
+
+    @GetMapping("/{loanId}")
+    public org.springframework.http.ResponseEntity<librarymanagementsystem.messaging.LoanCreatedData> getLoan(@PathVariable long loanId) {
+        var loan = facade.findLoan(loanId);
+        return loan == null ? org.springframework.http.ResponseEntity.notFound().build() : org.springframework.http.ResponseEntity.ok(loan);
+    }
 }

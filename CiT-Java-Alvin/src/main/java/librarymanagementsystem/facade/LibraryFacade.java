@@ -37,6 +37,10 @@ public class LibraryFacade {
         producer.loanCreated(event);
     }
 
+    public java.util.Collection<LoanCreatedData> findAllLoans() {
+        return loans.values();
+    }
+
     public LoanCreatedData findLoan(long loanId) {
         return loans.get(loanId);
     }

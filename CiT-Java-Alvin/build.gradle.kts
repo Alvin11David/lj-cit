@@ -23,6 +23,10 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-web")
 }
 
+springBoot {
+    mainClass.set("librarymanagementsystem.app.LibraryApplication")
+}
+
 tasks.test {
     useJUnitPlatform()
 }
