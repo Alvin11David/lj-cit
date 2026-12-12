@@ -1,0 +1,1 @@
+Covered about exercise 2 talking about reasons abouut a topic
