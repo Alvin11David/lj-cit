@@ -31,6 +31,10 @@ spring:
       auto-offset-reset: earliest
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
       value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+  logging:
+    pattern:
+      level: "%5p [%X{correlationId:-}]"
       
 management:
   endpoints:
