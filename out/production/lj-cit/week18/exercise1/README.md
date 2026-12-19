@@ -1,0 +1,4 @@
+Finished exercise 1 Expose Actuator metrics in Library API locally
+PS C:\Users\ALVIN\lj-cit> curl.exe "http://localhost:8080/actuator/metrics/http.server.requests?tag=uri:/loans&tag=method:POST"                                         
+{"name":"http.server.requests","baseUnit":"seconds","measurements":[{"statistic":"COUNT","value":201.0},{"statistic":"TOTAL_TIME","value":2.0151764},{"statistic":"MAX","value":0.573882}],"availableTags":[{"tag":"exception","values":["none"]},{"tag":"error","values":["none"]},{"tag":"outcome","values":["SUCCESS"]},{"tag":"status","values":["200"]}]}
+PS C:\Users\ALVIN\lj-cit> 

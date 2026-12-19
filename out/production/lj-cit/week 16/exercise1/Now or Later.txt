@@ -1,0 +1,16 @@
+For each step of a school fees payment, decide whether it must happen inside the
+request (now) or can be an event (later), and give one reason:
+1. Record the payment of UGX 450,000 against the student's account
+Ans: Now (Inside the request)
+
+2. Send the parent an SMS receipt
+Ans: Later (Event)
+
+3. Check the parent has enough balance before paying
+Ans: Now (Inside the request)
+
+4. Update the bursar's daily collections report
+Ans: Later (Event)
+
+5. Email the class teacher that fees are cleared
+Ans: Later (Event)
