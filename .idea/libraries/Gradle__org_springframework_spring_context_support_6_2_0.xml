@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.springframework:spring-context-support:6.2.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.springframework" artifactId="spring-context-support" version="6.2.0" baseVersion="6.2.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework/spring-context-support/6.2.0/dc8c4dcd60296c8d1d2429a839581bf8f457c1ab/spring-context-support-6.2.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework/spring-context-support/6.2.0/edaf5801a41b751d03852528481aabc51741fd24/spring-context-support-6.2.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

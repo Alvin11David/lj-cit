@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.springframework.data:spring-data-keyvalue:3.4.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.springframework.data" artifactId="spring-data-keyvalue" version="3.4.0" baseVersion="3.4.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-keyvalue/3.4.0/aee37bd009436511694e4639964c75f20a522997/spring-data-keyvalue-3.4.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-keyvalue/3.4.0/f12ccd8749cb4ac479d362f74427ec7c712a03a9/spring-data-keyvalue-3.4.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
