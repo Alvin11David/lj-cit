@@ -2,6 +2,7 @@ package librarymanagementsystem.facade;
 
 import librarymanagementsystem.dto.BookPageResponse;
 import librarymanagementsystem.dto.BookResponse;
+import librarymanagementsystem.exception.NotFoundException;
 import librarymanagementsystem.messaging.LoanCreatedData;
 import librarymanagementsystem.messaging.LoanCreatedEvent;
 import librarymanagementsystem.messaging.LoanEventProducer;
@@ -95,7 +96,11 @@ public class LibraryFacade {
     @Cacheable(value = "books", key = "#id")
     public BookResponse findById(Long id) {
         log.info("Cache miss - fetching book {} from database", id);
-        return books.get(id);
+        BookResponse book = books.get(id);
+        if (book == null) {
+            throw new NotFoundException("Book not found: " + id);
+        }
+        return book;
     }
 
     @Cacheable(cacheNames = "bookPages", key = "#page + '-' + #size", condition = "#page == 1")

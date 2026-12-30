@@ -1,8 +1,12 @@
 package librarymanagementsystem.controller;
 
+import jakarta.validation.Valid;
+import librarymanagementsystem.dto.AddBookRequest;
+import librarymanagementsystem.dto.ApiResponse;
 import librarymanagementsystem.dto.BookPageResponse;
 import librarymanagementsystem.dto.BookResponse;
 import librarymanagementsystem.facade.LibraryFacade;
+import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -29,8 +33,10 @@ public class BookController {
     }
 
     @PostMapping
-    public BookResponse addBook(@RequestBody BookResponse book) {
-        return facade.addBook(book);
+    @ResponseStatus(HttpStatus.CREATED)
+    public ApiResponse<BookResponse> addBook(@Valid @RequestBody AddBookRequest request) {
+        BookResponse book = new BookResponse(request.id(), request.title(), request.author(), request.availableCopies());
+        return ApiResponse.success(facade.addBook(book));
     }
 
     @PutMapping("/{id}")
