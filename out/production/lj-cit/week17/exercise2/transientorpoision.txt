@@ -1,0 +1,9 @@
+Classify each failure and say what the consumer should do:
+5. The PostgreSQL connection was refused for 20 seconds during a
+Ans: Transient failure - retry with backoff
+
+6. The message is {"loan_id": "abc"} — the id is not a number
+Ans: Poison - do not retry.
+
+7. The SMS gateway returned "503 Service Unavailable"
+Ans: Transient failure - retry with exponential backoff

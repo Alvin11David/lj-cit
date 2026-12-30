@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.springframework.data:spring-data-redis:3.4.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.springframework.data" artifactId="spring-data-redis" version="3.4.0" baseVersion="3.4.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-redis/3.4.0/d59875676ff290082e3432c5035adc6323cdcc73/spring-data-redis-3.4.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../.gradle/caches/modules-2/files-2.1/org.springframework.data/spring-data-redis/3.4.0/f7fe80adf6a9104d77d2901a5e18560e79ecf126/spring-data-redis-3.4.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

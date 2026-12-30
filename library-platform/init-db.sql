@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS loans (
+    loan_id BIGINT PRIMARY KEY,
+    member_id VARCHAR(100) NOT NULL,
+    book_id BIGINT NOT NULL,
+    due_date DATE NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
